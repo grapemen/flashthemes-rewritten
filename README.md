@@ -1,2 +1,2 @@
 # FlashThemes Rewritten
-makes life easier
+this is shitty do not use
